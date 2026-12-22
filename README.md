@@ -84,5 +84,5 @@ Verified scenarios:
 
 ## Submission Links
 
-- **GitHub Repository**: `<your-github-repo-url>`
-- **Live Demo (GitHub Pages)**: `<your-github-pages-url>`
+- **GitHub Repository**: https://github.com/kavinaya1207/interncircle-project-02-todo-list
+- **Live Demo (GitHub Pages)**: https://kavinaya1207.github.io/interncircle-project-02-todo-list/
